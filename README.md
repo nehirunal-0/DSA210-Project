@@ -1,5 +1,5 @@
 # DSA210-Project
-# Veganomics: Building Muscle on a Vegan Student Budget
+# Optimized Protein Intake on a Vegan Student Budget
 
 **DSA210 Term Project, Fall 2026** · Status: data collection in progress
 
